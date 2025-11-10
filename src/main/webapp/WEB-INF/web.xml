@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app
+        xmlns="https://jakarta.ee/xml/ns/jakartaee"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+        version="6.0">
+
+  <display-name>W9Project</display-name>
+
+  <!-- EASY -->
+  <servlet>
+    <servlet-name>easy-attendance</servlet-name>
+    <servlet-class>org.example.easy.AttendanceController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>easy-attendance</servlet-name>
+    <url-pattern>/easy/attendance</url-pattern>
+  </servlet-mapping>
+
+  <!-- MEDIUM (you will implement later) -->
+  <servlet>
+    <servlet-name>medium-attendance</servlet-name>
+    <servlet-class>org.example.medium.AttendanceController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>medium-attendance</servlet-name>
+    <url-pattern>/medium/attendance</url-pattern>
+  </servlet-mapping>
+
+  <!-- HARD (you will implement later) -->
+  <servlet>
+    <servlet-name>hard-attendance</servlet-name>
+    <servlet-class>org.example.hard.AttendanceController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>hard-attendance</servlet-name>
+    <url-pattern>/hard/attendance</url-pattern>
+  </servlet-mapping>
+</web-app>
